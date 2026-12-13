@@ -37,4 +37,4 @@ My work primarily involves AI and Smart Contract Engineering, contributing prima
 ## 📊 Stats and Activity
 
 <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://streak-stats.demolab.com/?user=Redestiny&show_icons=true&theme=default" height="192px"/></a>
-<a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Redestiny&langs_count=8&layout=compact&theme=default" height="192px"/></a>
+<a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Redestiny&langs_count=8&layout=compact&theme=default" height="192px"/></a>
